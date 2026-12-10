@@ -1,0 +1,27 @@
+import Svg, { Path } from 'react-native-svg';
+
+type IconProps = {
+  size?: number;
+  color?: string;
+};
+
+export function WorkBlankIcon({ size = 24, color = '#1c1c1e' }: IconProps) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <Path
+        d="M7.4458 14.7245H17.0388"
+        stroke={color}
+        strokeWidth={1.5}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <Path
+        d="M7.61214 21.062C4.50414 20.491 2.64014 18.818 2.64014 14.014V7.94898C2.64014 5.50698 3.89014 3.40998 6.26214 2.92298C8.63314 2.43498 10.4351 2.60398 11.9321 3.41098C13.4301 4.21898 13.0011 5.41098 14.5401 6.28698C16.0801 7.16298 18.5571 5.84698 20.1751 7.59198C21.8691 9.41998 21.8601 12.226 21.8601 14.014C21.8601 20.811 18.0531 21.35 12.2501 21.35"
+        stroke={color}
+        strokeWidth={1.5}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </Svg>
+  );
+}

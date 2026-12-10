@@ -1,0 +1,13 @@
+{
+  "name": "@helios/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Helios server — proprietary source omitted from portfolio tree",
+  "scripts": {
+    "dev": "node -e \"console.error('Helios server source omitted from public portfolio. See SOURCE_AVAILABLE.md'); process.exit(1)\"",
+    "start": "npm run dev",
+    "typecheck": "node -e \"process.exit(0)\"",
+    "test:security": "node -e \"process.exit(0)\""
+  }
+}

@@ -1,0 +1,11 @@
+export { FloatingTabBar, FLOATING_TAB_BAR_HEIGHT, FLOATING_TAB_BAR_MARGIN } from './components/FloatingTabBar';
+export type { FloatingTabBarOptions } from './components/FloatingTabBar';
+export { LiquidGlass, LiquidGlassCluster, canUseLiquidGlass } from './components/LiquidGlass';
+export { TabAnimIcon } from './components/icons/TabAnimIcon';
+export { PlusIcon } from './components/icons/PlusIcon';
+export { ChromeProvider, useChrome, useHideTabBarWhile, useHideTabBarOnFocus } from './lib/chrome';
+export { NavbarThemeProvider, useNavbarColors, useNavbarTheme, navbarLightColors, navbarDarkColors } from './lib/theme';
+export { defaultNavbarLabels } from './lib/labels';
+export type { NavbarLabels } from './lib/labels';
+export { TAB_ICON_FRAMES, FRAME_MS } from './lib/tabIconFrames';
+export type { TabIconKey } from './lib/tabIconFrames';

@@ -1,0 +1,20 @@
+{
+  "description": "Dépendances npm pour navbar-kit (Expo SDK 54)",
+  "dependencies": {
+    "expo": "^54.0.0",
+    "expo-blur": "~15.0.8",
+    "expo-glass-effect": "~0.1.10",
+    "expo-haptics": "~15.0.8",
+    "expo-router": "~6.0.24",
+    "react-native-gesture-handler": "~2.28.0",
+    "react-native-reanimated": "~4.1.1",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-svg": "^15.15.5"
+  },
+  "notes": [
+    "Rebuild natif iOS requis pour expo-glass-effect (liquid glass).",
+    "babel.config.js : plugins: ['react-native-reanimated/plugin'] en dernier.",
+    "app/_layout.tsx : GestureHandlerRootView + ChromeProvider + NavbarThemeProvider."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "blvck-glass-navbar",
+  "version": "1.0.0",
+  "description": "Native liquid glass navbar for Blvck",
+  "main": "src/index.ts",
+  "peerDependencies": {
+    "expo": "*",
+    "expo-modules-core": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}

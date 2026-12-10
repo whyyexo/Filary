@@ -1,0 +1,30 @@
+{
+  "name": "@helios/sdk",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Portable Helios analytics + auth client. Zero runtime dependencies.",
+  "type": "module",
+  "sideEffects": [
+    "./src/auto.ts"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./auto": "./src/auto.ts",
+    "./react": "./src/react.tsx",
+    "./next": "./src/next.tsx",
+    "./types": "./src/types.ts",
+    "./adapter": "./src/adapter.ts"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "typescript": "^5"
+  }
+}

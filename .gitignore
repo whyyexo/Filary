@@ -1,0 +1,83 @@
+# Dependencies
+node_modules/
+node_modules.nosync/
+**/node_modules/
+
+# Env — keep only the example templates
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Next.js
+.next/
+.next.nosync/
+out/
+data/
+*.tsbuildinfo
+next-env.d.ts
+
+# Expo / React Native (mobile/)
+.expo/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/expo-env.d.ts
+mobile/ios/
+mobile/android/
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.metro-health-check*
+
+# Vercel
+.vercel/
+
+# Helios local ingest / stores
+.data/
+helios/data/
+**/data/events.jsonl
+
+# Native project roots (if generated at repo root)
+/ios/
+/android/
+
+# Debug / logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.pnpm-debug.log*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.pem
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# Local agent / IDE scaffolding (do not publish)
+.cursor/
+.agents/
+AGENTS.md
+CLAUDE.md
+
+# Finder duplicate copies (macOS "foo 2.ext")
+* 2.*
+* 3.*
+* 4.*
+* 5.*
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Local scratch
+tmp/
+temp/

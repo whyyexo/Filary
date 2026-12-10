@@ -1,0 +1,4 @@
+Contact: mailto:security@getfilary.com
+Policy: https://www.getfilary.com/legal/security
+Preferred-Languages: en, fr
+Canonical: https://www.getfilary.com/.well-known/security.txt

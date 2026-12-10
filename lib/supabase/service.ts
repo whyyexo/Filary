@@ -1,0 +1,15 @@
+import { createClient, type SupabaseClient } from "@supabase/supabase-js";
+import { runtimeEnv } from "@/lib/supabase/runtime-env";
+
+/** Trusted backend client. Bypasses RLS. Never import this from client components. */
+export function serviceSupabase(): SupabaseClient | null {
+  const url = runtimeEnv("NEXT_PUBLIC_SUPABASE_URL");
+  const key = runtimeEnv("SUPABASE_SERVICE_ROLE_KEY");
+  if (!url || !key) return null;
+  return createClient(url, key, {
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+    global: {
+      fetch: (input, init) => fetch(input, { ...init, cache: "no-store", signal: AbortSignal.timeout(8000) }),
+    },
+  });
+}
